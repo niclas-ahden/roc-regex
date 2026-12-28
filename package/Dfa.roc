@@ -359,7 +359,8 @@ Dfa := [].{
                 $e = { ..$e, complete: False }
                 $running = False
             } else {
-                $e = List.fold(Arena.upto($e.minterm_count.to_u64()), $e, |acc, c| (Dfa.step(acc, $s.to_u32_wrap(), c.to_u32_wrap())).e)
+                s = $s
+                $e = List.fold(Arena.upto($e.minterm_count.to_u64()), $e, |acc, c| (Dfa.step(acc, s.to_u32_wrap(), c.to_u32_wrap())).e)
                 $s = $s + 1
             }
         }
