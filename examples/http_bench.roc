@@ -6,7 +6,7 @@
 ## sums every piece's length plus the matched route's index, so a divergence in
 ## any piece changes it and the comparison is invalid.
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.29.0/9WyaGWRAjfxQYBS6Q1BkXR3F1mauDvLUzQDaQmLVAWWC.tar.zst",
 	http: "../package-http/main.roc",
 }
 import pf.Stdout
